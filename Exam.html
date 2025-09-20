@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Membership Pricing</title>
+  <link rel="stylesheet" href="exam.css">
+  <!-- Tailwind CDN for responsiveness (optional) -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <div class="container mx-auto py-10 px-4">
+    <h1 class="text-3xl md:text-4xl font-bold text-center mb-6">Gym Membership Plans</h1>
+
+    <!-- Toggle -->
+    <div class="flex justify-center items-center space-x-3 mb-10">
+      <span class="font-semibold">Monthly</span>
+      <label class="relative inline-flex items-center cursor-pointer">
+        <input type="checkbox" id="toggle" class="sr-only">
+        <div class="w-11 h-6 bg-gray-300 rounded-full peer-checked:bg-green-500 transition"></div>
+        <div class="absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition-transform peer-checked:translate-x-5"></div>
+      </label>
+      <span class="font-semibold">Yearly</span>
+    </div>
+
+    <!-- Pricing Table -->
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Basic Plan -->
+      <div class="bg-white rounded-2xl shadow p-6 text-center">
+        <h2 class="text-xl font-bold mb-4">Basic</h2>
+        <p class="text-gray-500 mb-4">Access to gym floor</p>
+        <div class="text-4xl font-extrabold mb-4">
+          <span class="price" data-monthly="₹999" data-yearly="₹9,999">₹999</span>
+        </div>
+        <button class="bg-green-500 text-white px-6 py-2 rounded-xl hover:bg-green-600">Choose Plan</button>
+      </div>
+
+      <!-- Standard Plan (Popular) -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 text-center border-2 border-green-500 popular">
+        <h2 class="text-xl font-bold mb-4">Standard <span class="bg-green-100 text-green-600 text-xs px-2 py-1 rounded-full">Most Popular</span></h2>
+        <p class="text-gray-500 mb-4">Gym + Classes</p>
+        <div class="text-4xl font-extrabold mb-4">
+          <span class="price" data-monthly="₹1499" data-yearly="₹14,499">₹1499</span>
+        </div>
+        <button class="bg-green-500 text-white px-6 py-2 rounded-xl hover:bg-green-600">Choose Plan</button>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="bg-white rounded-2xl shadow p-6 text-center">
+        <h2 class="text-xl font-bold mb-4">Premium</h2>
+        <p class="text-gray-500 mb-4">All Access + Personal Trainer</p>
+        <div class="text-4xl font-extrabold mb-4">
+          <span class="price" data-monthly="₹2499" data-yearly="₹24,999">₹2499</span>
+        </div>
+        <button class="bg-green-500 text-white px-6 py-2 rounded-xl hover:bg-green-600">Choose Plan</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="exam.js"></script>
+</body>
+</html>
